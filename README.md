@@ -1,50 +1,82 @@
-# 👋 Hi, I’m @Ilyuxadwa
+# 👋 Hi, I'm @Ilyuxadwa!
 
-## Who am I?
-- Owner of IleafDevelopment
-- Member of Exodus Studio
+🌐 [**Portfolio**](https://ilyuxadwa.github.io/Portfolio/)
 
-# About me
-## Personal Info
-My name is Ilya, but everyone knows me as **Ilyuxadwa**. I’m creative and focused on my goals. I like experimenting with new ideas and turning concepts into real projects. I'm a friendly and calm and flexible person, so it’s okay for me to work both ways: solo and in teams. If someone needs my help and I have possibility to do that - I’ll give it for sure. In daily life, I try to spend time on useful things, but I also leave some time to **take a break from work** and keep motivation (games, movies, etc).  I always want to learn new tools, improve my skills, and adapt to new challenges.
+## 👨‍💻 Who Am I?
+// A quick introduction to who I am and what I do.
 
-## Professional Info
-
-I started coding at a young age and now have **6+ years of experience**.  
-I’ve worked on many projects such as **bots, utilities, games, and mods**.  
-I also have good knowledge of **cybersecurity basics**.
-
-
-In my own projects, I often work as a **designer**. I’m still improving, but I learn fast and creativity is one of my strongest sides.
-
-As a project manager, I usually worked solo — creating big ideas, balancing game systems, and keeping projects updated and organized.
-
-My main focus is **game development**. I like building projects from a small idea into a full product — from brainstorming and balancing systems to development and publishing.
+- 🚀 Owner of **IleafDevelopment**
+- 🎨 Game Artist at **Exodus Studio**
+- 💻 Software Developer with **6+ years of experience**
 
 ---
 
-# Skills & Tools
+# 🧑‍💻 About Me
+// A little about my background, interests, and approach to development.
+
+## Personal Background
+
+Hi! I'm Illia Kravchuk, also known as **Ilyuxadwa**.
+
+I'm a software developer from Ukraine passionate about creating useful software, exploring new technologies, and turning ideas into real projects.
+
+I've been programming since 2020, working on various projects, including desktop applications, games, automation tools, libraries, and Minecraft mods.
+
+Besides programming, I'm interested in UI/UX design, game design, and software architecture. I enjoy working both independently and in teams, learning new things, and taking projects from idea to release.
+
+---
+
+# 🛠️ Technical Skills
+// Technologies and tools I use throughout development.
 
 ## 💻 Programming Languages
-- Python (Bots, Utilities)
-- C# (Games, Software, Mods)
-- Java/Kotlin (Mods)
+// Languages I use to build software, applications, and games.
 
-## 🎨 Drawing Skills
-- PixelArt
-- Vector Art
-- UI/UX
-- Logos
-  
-## 🛠 Other skills
-- GIT
-- SQL/MongoDB
-- AI
-- GameDesign
+- Python
+- C#
+- Java
+- Kotlin
+- JavaScript
+- AutoHotkey
+
+## ⚙️ Technologies & Frameworks
+// Frameworks, platforms, and tools I'm familiar with.
+
 - Unity
+- Flet
+- React
+- Flutter
+- Node.js
+- SQLite & MongoDB
+- Docker
+- Git
 
-### Project
+## 🎨 Design & Creative Skills
+// Visual design and game development skills.
 
-Stellaris
-ColorfulParadise
-IleafCore
+- Pixel Art
+- Vector Art
+- 3D Modeling
+- UI/UX Design
+- Game Design
+- Gameplay & Systems Balancing
+
+---
+
+# 🚀 Featured Projects
+// Here are some of the projects I've created or contributed to.
+
+- **[HandPilot](https://github.com/Ilyuxadwa/HandPilot)** — Desktop assistant for controlling your PC and games using voice commands and hand gestures.
+- **[Build Your RPG Life](https://github.com/Ilyuxadwa/Build-Your-RPG-Life)** — Gamified habit tracker that turns everyday life into an RPG.
+- **[MCPublisher](https://github.com/Ilyuxadwa/MCPublisher)** — Tool for publishing Minecraft mods to Modrinth and CurseForge simultaneously.
+- **[UnifiedUI](https://github.com/Ilyuxadwa/UnifiedUI)** — Python UI library built on Flet.
+- **[Stellaris](https://github.com/st0x0ef/stellaris-2.0)** — Popular Minecraft space exploration mod with 2M+ downloads. Contributing as a Game Artist at Exodus Studio.
+
+---
+
+# 📫 Contact & Links
+// Feel free to reach out or check out my work.
+
+- 🌐 **Portfolio:** [ilyuxadwa.github.io/Portfolio](https://ilyuxadwa.github.io/Portfolio/)
+- 💻 **GitHub:** [@Ilyuxadwa](https://github.com/Ilyuxadwa)
+- 📧 **Email:** [il.kravchuk@proton.me](mailto:il.kravchuk@proton.me)
